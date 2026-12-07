@@ -15,6 +15,7 @@ src/main/webapp/
   assets/js/                      Navigation, typing, and scroll effects
   assets/image/                   Profile photo
   index.html                      Portfolio page
+  resume.pdf                      Downloadable resume
 pom.xml                           Spring Boot Maven build
 ```
 
@@ -37,7 +38,7 @@ Open `http://localhost:4173/`. Run unit tests with:
 mvn test
 ```
 
-The email address and Email Me button use `mailto:yashsonawane1008@gmail.com`, opening the visitor's configured email application. LinkedIn and GitHub open in new tabs. No contact API, SMTP credentials, or automatic email delivery are used.
+The email address and Email Me button use `mailto:yashsonawane13032006@gmail.com`, opening the visitor's configured email application. LinkedIn and GitHub open in new tabs. No contact API, SMTP credentials, or automatic email delivery are used.
 
 ## Deploy on Netlify
 
