@@ -38,3 +38,17 @@ mvn test
 ```
 
 The email address and Email Me button use `mailto:yashsonawane1008@gmail.com`, opening the visitor's configured email application. LinkedIn and GitHub open in new tabs. No contact API, SMTP credentials, or automatic email delivery are used.
+
+## Deploy on Netlify
+
+Live site: https://yashportfully.netlify.app
+
+This portfolio is hosted as a static site; `netlify.toml` publishes `src/main/webapp` without a build command. The first production deploy was made from the Netlify CLI. Deploy later changes from the project root with:
+
+```powershell
+npx netlify-cli deploy --prod --dir src/main/webapp
+```
+
+To enable automatic deploys on GitHub pushes, connect this Netlify project to `Yashsonawane8446/yashportfully` from the Netlify project settings.
+
+The resume is included as `src/main/webapp/resume.pdf`, so the download works on static hosting. The Java servlet remains available when running the Spring Boot application locally, but Netlify serves the static site and does not run the Java backend.
